@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#141c16" />
-  <meta name="description" content="photography, cinematography, reels, and visual editing by gani_cinematics." />
+  <meta name="description" content="photography, cinematography, wedding films, reels, and visual editing by gani_cinematics." />
   <title>gani_cinematics — portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,7 +44,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(20, 28, 22, 0.92);
+      background: rgba(20, 28, 22, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -58,7 +58,7 @@
 
     .brand {
       font-family: "Cormorant Garamond", serif;
-      font-size: 1.5rem;
+      font-size: 1.55rem;
       font-weight: 500;
       letter-spacing: 0.04em;
       text-transform: lowercase;
@@ -101,7 +101,7 @@
 
     .hero p {
       color: var(--muted);
-      max-width: 560px;
+      max-width: 580px;
       font-size: 0.96rem;
       margin-bottom: 32px;
     }
@@ -153,6 +153,7 @@
       justify-content: space-between;
       align-items: baseline;
       margin-bottom: 36px;
+      gap: 16px;
     }
 
     .section-head h2 {
@@ -265,4 +266,258 @@
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--olive-main);
+      border: 1px solid var(--border);
+      padding: 24px;
+    }
+
+    .service-card h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.35rem;
+      font-weight: 500;
+      text-transform: lowercase;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      background: var(--olive-main);
+      border: 1px solid var(--border);
+      padding: 32px;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: lowercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      font-weight: 400;
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact-value:hover { border-bottom-color: var(--text); }
+
+    footer {
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: lowercase;
+      letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 16px; font-size: 0.8rem; }
+      .hero { padding: 64px 0 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">gani_cinematics</a>
+      <nav class="nav-links">
+        <a href="#works">works</a>
+        <a href="#services">services</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="hero-tag">photography &middot; cinematography &middot; visual editing</p>
+      <h1>visual stories crafted in quiet frames.</h1>
+      <p>
+        gani_cinematics by ganesh g. candid and traditional photography, wedding films,
+        model portfolios, events, reels, and color-graded visual editing.
+      </p>
+      <div class="hero-actions">
+        <a href="#works" class="btn btn-primary">view works</a>
+        <a href="#contact" class="btn btn-outline">book a shoot</a>
+      </div>
+    </section>
+
+    <section id="works">
+      <div class="section-head">
+        <h2>selected works</h2>
+        <span>click a project to open</span>
+      </div>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <h2>services</h2>
+        <span>what we shoot</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>weddings &amp; films</h3>
+          <p>candid and traditional photography, pre-weddings, haldi, mehendi, and cinematic wedding films.</p>
+        </div>
+        <div class="service-card">
+          <h3>model &amp; fashion</h3>
+          <p>editorial portraits, portfolio shoots, styling direction, and high-end photo retouching.</p>
+        </div>
+        <div class="service-card">
+          <h3>events &amp; reels</h3>
+          <p>all kinds of event coverage, short-form social reels, mobile and camera cinematography, and monthly brand content.</p>
+        </div>
+        <div class="service-card">
+          <h3>editing &amp; color</h3>
+          <p>photo retouching, color grading, and video editing tailored for brands and creators.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="border-bottom: none;">
+      <div class="section-head">
+        <h2>contact</h2>
+        <span>inquiries &amp; bookings</span>
+      </div>
+      <div class="contact-box">
+        <div>
+          <div class="contact-label">phone / whatsapp</div>
+          <a class="contact-value" href="tel:+918951194723">+91 8951194723</a>
+        </div>
+        <div>
+          <div class="contact-label">email</div>
+          <a class="contact-value" href="mailto:gani23ggu@gmail.com">gani23ggu@gmail.com</a>
+        </div>
+        <div>
+          <div class="contact-label">instagram</div>
+          <a class="contact-value" href="https://instagram.com/gani_cinematics" target="_blank" rel="noopener">@gani_cinematics</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2027 gani_cinematics &middot; ganesh g</div>
+  </footer>
+
+  <!-- Project Gallery Overlay -->
+  <div id="gallery-modal" class="gallery-modal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <div class="container modal-header-inner">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <button id="close-modal" class="btn btn-outline" type="button">back to works</button>
+      </div>
+    </div>
+    <div class="container modal-body">
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </div>
+  </div>
+
+  <script>
+    const projects = [
+      "aadya", "event", "hamzza", "hrishika", "madhu",
+      "ragini", "revanth", "wedding-candid", "wedding-candid-2"
+    ];
+    const exts = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp"];
+    const projectsGrid = document.getElementById("projects-grid");
+    const modal = document.getElementById("gallery-modal");
+    const modalTitle = document.getElementById("modal-title");
+    const galleryGrid = document.getElementById("gallery-grid");
+    const closeBtn = document.getElementById("close-modal");
+
+    function loadWithFallback(img, folder, num, onFail) {
+      let extIdx = 0;
+      img.src = `images/${folder}/${num}.${exts[0]}`;
+      img.onerror = () => {
+        extIdx += 1;
+        if (extIdx < exts.length) {
+          img.src = `images/${folder}/${num}.${exts[extIdx]}`;
+        } else if (onFail) {
+          onFail();
+        }
+      };
+    }
+
+    function openProject(folder) {
+      const label = folder.replace(/-/g, " ");
+      modalTitle.textContent = label;
+      galleryGrid.innerHTML = "";
+      modal.classList.add("active");
+      document.body.classList.add("modal-open");
+      modal.scrollTop = 0;
+
+      for (let i = 1; i <= 40; i++) {
+        const img = document.createElement("img");
+        img.alt = `${label} ${i}`;
+        img.loading = "lazy";
+        loadWithFallback(img, folder, i, () => img.remove());
+        galleryGrid.appendChild(img);
+      }
+    }
+
+    function closeProject() {
+      modal.classList.remove("active");
+      document.body.classList.remove("modal-open");
+      galleryGrid.innerHTML = "";
+    }
+
+    closeBtn.addEventListener("click", closeProject);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeProject();
+    });
+
+    projects.forEach((folder) => {
+      const label = folder.replace(/-/g, " ");
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "project-card";
+
+      const cover = document.createElement("img");
+      cover.className = "project-cover";
+      cover.alt = label;
+      cover.loading = "lazy";
+      loadWithFallback(cover, folder, 1, () => card.remove());
+
+      const meta = document.createElement("div");
+      meta.className = "project-meta";
+      meta.innerHTML = `<span class="project-name">${label}</span><span class="project-open">view gallery &rarr;</span>`;
+
+      card.appendChild(cover);
+      card.appendChild(meta);
+      card.addEventListener("click", () => openProject(folder));
+      projectsGrid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
