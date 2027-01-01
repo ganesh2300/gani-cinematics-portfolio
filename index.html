@@ -3,58 +3,191 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gani_cinematics — Works</title>
+  <meta name="theme-color" content="#141c16" />
+  <meta name="description" content="photography, cinematography, reels, and visual editing by gani_cinematics." />
+  <title>gani_cinematics — portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #1d261f;
-      --surface: #253027;
+      --bg: #141c16;
+      --olive-main: #1e2b22;
+      --surface: #223026;
       --text: #f4f6f4;
-      --muted: #b7c2b8;
+      --muted: rgba(244, 246, 244, 0.68);
       --border: rgba(244, 246, 244, 0.14);
     }
-    * { box-sizing: border-box; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
     body {
-      margin: 0;
-      padding: 32px 20px 64px;
       background: var(--bg);
       color: var(--text);
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      font-weight: 300;
+      line-height: 1.6;
     }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
     header {
-      max-width: 1120px;
-      margin: 0 auto 36px;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(20, 28, 22, 0.92);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding-bottom: 16px;
     }
-    h1 {
-      margin: 0;
-      font-size: 1.15rem;
+
+    .nav {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.5rem;
       font-weight: 500;
       letter-spacing: 0.04em;
       text-transform: lowercase;
     }
-    .subtitle {
-      color: var(--muted);
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
       font-size: 0.85rem;
-      text-transform: lowercase;
-    }
-    main { max-width: 1120px; margin: 0 auto; }
-    .project { margin-bottom: 44px; }
-    .project-title {
-      margin: 0 0 14px;
-      font-size: 0.95rem;
-      font-weight: 500;
       color: var(--muted);
       text-transform: lowercase;
+      letter-spacing: 0.04em;
     }
+
+    .nav-links a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero {
+      padding: 88px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-tag {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: lowercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(2.6rem, 6vw, 4.4rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: 0.01em;
+      text-transform: lowercase;
+      max-width: 720px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 560px;
+      font-size: 0.96rem;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: lowercase;
+      border: 1px solid var(--text);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--text);
+    }
+
+    .btn-outline {
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--text);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 36px;
+    }
+
+    .section-head h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 2rem;
+      font-weight: 400;
+      text-transform: lowercase;
+    }
+
+    .section-head span {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: lowercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Portfolio Grid */
+    .project { margin-bottom: 48px; }
+    .project:last-child { margin-bottom: 0; }
+
+    .project-title {
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      margin-bottom: 14px;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 12px;
     }
+
     .grid img {
       width: 100%;
       aspect-ratio: 4 / 5;
@@ -63,53 +196,193 @@
       background: var(--surface);
       border: 1px solid var(--border);
     }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--olive-main);
+      border: 1px solid var(--border);
+      padding: 24px;
+    }
+
+    .service-card h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.35rem;
+      font-weight: 500;
+      text-transform: lowercase;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      background: var(--olive-main);
+      border: 1px solid var(--border);
+      padding: 32px;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: lowercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      font-weight: 400;
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact-value:hover {
+      border-bottom-color: var(--text);
+    }
+
+    footer {
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: lowercase;
+      letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 16px; font-size: 0.8rem; }
+      .hero { padding: 64px 0 48px; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>gani_cinematics</h1>
-    <span class="subtitle">selected works</span>
+    <div class="container nav">
+      <a href="#top" class="brand">gani_cinematics</a>
+      <nav class="nav-links">
+        <a href="#works">works</a>
+        <a href="#services">services</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </div>
   </header>
-  <main id="works"></main>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="hero-tag">photography &middot; cinematography &middot; visual editing</p>
+      <h1>visual stories crafted in quiet frames.</h1>
+      <p>
+        gani_cinematics by ganesh g. candid and traditional photography, wedding films,
+        model portfolios, reels, and color-graded visual editing.
+      </p>
+      <div class="hero-actions">
+        <a href="#works" class="btn btn-primary">view works</a>
+        <a href="#contact" class="btn btn-outline">book a shoot</a>
+      </div>
+    </section>
+
+    <section id="works">
+      <div class="section-head">
+        <h2>selected works</h2>
+        <span>archive</span>
+      </div>
+      <div id="works-grid"></div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <h2>services</h2>
+        <span>what we shoot</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>weddings &amp; films</h3>
+          <p>candid and traditional photography, pre-weddings, haldi, mehendi, and cinematic wedding films.</p>
+        </div>
+        <div class="service-card">
+          <h3>model &amp; fashion</h3>
+          <p>editorial portraits, portfolio shoots, styling direction, and high-end photo retouching.</p>
+        </div>
+        <div class="service-card">
+          <h3>events &amp; reels</h3>
+          <p>event coverage, short-form social reels, mobile and camera cinematography, and monthly brand content.</p>
+        </div>
+        <div class="service-card">
+          <h3>editing &amp; color</h3>
+          <p>two years of photo retouching and color grading alongside crisp video editing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="border-bottom: none;">
+      <div class="section-head">
+        <h2>contact</h2>
+        <span>inquiries &amp; bookings</span>
+      </div>
+      <div class="contact-box">
+        <div>
+          <div class="contact-label">phone / whatsapp</div>
+          <a class="contact-value" href="tel:+918951194723">+91 8951194723</a>
+        </div>
+        <div>
+          <div class="contact-label">email</div>
+          <a class="contact-value" href="mailto:gani23ggu@gmail.com">gani23ggu@gmail.com</a>
+        </div>
+        <div>
+          <div class="contact-label">instagram</div>
+          <a class="contact-value" href="https://instagram.com/gani_cinematics" target="_blank" rel="noopener">@gani_cinematics</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2027 gani_cinematics &middot; ganesh g</div>
+  </footer>
 
   <script>
     const projects = [
-      { folder: "aadya", label: "aadya", count: 10 },
-      { folder: "event", label: "event", count: 10 },
-      { folder: "hamzza", label: "hamzza", count: 10 },
-      { folder: "hrishika", label: "hrishika", count: 10 },
-      { folder: "madhu", label: "madhu", count: 10 },
-      { folder: "ragini", label: "ragini", count: 10 },
-      { folder: "revanth", label: "revanth", count: 10 },
-      { folder: "wedding-candid", label: "wedding candid", count: 10 },
-      { folder: "wedding-candid-2", label: "wedding candid ii", count: 10 }
+      "aadya", "event", "hamzza", "hrishika", "madhu",
+      "ragini", "revanth", "wedding-candid", "wedding-candid-2"
     ];
+    const exts = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp"];
+    const works = document.getElementById("works-grid");
 
-    const container = document.getElementById("works");
+    projects.forEach((folder) => {
+      const block = document.createElement("div");
+      block.className = "project";
+      block.innerHTML = `<h3 class="project-title">${folder.replace(/-/g, " ")}</h3><div class="grid"></div>`;
+      const grid = block.querySelector(".grid");
 
-    projects.forEach(({ folder, label, count }) => {
-      const section = document.createElement("section");
-      section.className = "project";
-
-      const heading = document.createElement("h2");
-      heading.className = "project-title";
-      heading.textContent = label;
-      section.appendChild(heading);
-
-      const grid = document.createElement("div");
-      grid.className = "grid";
-
-      for (let i = 1; i <= count; i++) {
+      for (let i = 1; i <= 40; i++) {
         const img = document.createElement("img");
-        img.src = `images/${folder}/${i}.jpg`;
-        img.alt = `${label} ${i}`;
+        let extIdx = 0;
+        img.alt = `${folder} ${i}`;
         img.loading = "lazy";
-        img.onerror = () => img.remove();
+        img.src = `images/${folder}/${i}.${exts[0]}`;
+        img.onerror = () => {
+          extIdx += 1;
+          if (extIdx < exts.length) {
+            img.src = `images/${folder}/${i}.${exts[extIdx]}`;
+          } else {
+            img.remove();
+            if (!grid.children.length) block.remove();
+          }
+        };
         grid.appendChild(img);
       }
-
-      section.appendChild(grid);
-      container.appendChild(section);
+      works.appendChild(block);
     });
   </script>
 </body>
